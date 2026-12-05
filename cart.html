@@ -6,23 +6,32 @@
   <title>Cart</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="shop.css">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
 
-  <div class="top-promo-bar">Free delivery on orders above ₦20,000</div>
+  <div class="top-promo-bar"><span>Free delivery on orders above ₦20,000</span><span>Easy returns</span><span>Secure payments</span></div>
   <header class="buyer-header">
     <div class="container header-inner">
       <a class="brand-placeholder" href="index.html"><span class="brand-mark">S</span> My Store</a>
       <form class="search-bar" onsubmit="return false">
-        <input type="search" placeholder="Search products, brands and categories">
-        <button class="btn btn-primary" type="submit">Search</button>
+        <input type="search" placeholder="Search products, brands and categories" aria-label="Search">
+        <button class="search-go" type="submit" aria-label="Search"><svg class="i"><use href="#i-search"/></svg></button>
       </form>
       <div class="header-actions">
-        <a class="header-link" href="seller.html">Sell with us</a>
-        <a class="header-link" href="cart.html">Cart <span class="cart-badge">0</span></a>
+        <a class="hdr-icon" href="#"><svg class="i"><use href="#i-user"/></svg><span>Account</span></a>
+        <a class="hdr-icon" href="#"><svg class="i"><use href="#i-heart"/></svg><span>Wishlist</span></a>
+        <a class="hdr-icon" href="cart.html"><svg class="i"><use href="#i-cart"/></svg><span>Cart</span><b class="cart-badge">0</b></a>
       </div>
     </div>
   </header>
+  <nav class="nav-row" aria-label="Main">
+    <div class="container">
+      <a class="all-cats" href="index.html#shop" data-cat=""><svg class="i"><use href="#i-menu"/></svg> All categories</a>
+      <a href="index.html">Home</a><a href="index.html#shop">Shop</a><a href="index.html#shop">New arrivals</a>
+      <a class="push" href="index.html">Track order</a>
+    </div>
+  </nav>
 
   <main class="container buyer-main">
     <div class="product-layout">

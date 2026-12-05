@@ -31,15 +31,25 @@
 
       <section id="home">
         <h1 class="page-title">Hey there, here is where your store is at</h1>
-        <p class="page-sub">Your to-do list and sales for this week.</p>
+        <p class="page-sub">Every number here comes from your real orders, products and ratings.</p>
+        <h3 class="blk-title">Yours to do</h3>
         <div class="grid-2">
           <div class="panel"><h3 id="pendingTitle">Pending orders (0)</h3><p>Process new orders before they are cancelled.</p><a class="btn btn-soft-green btn-block" href="#orders">Check orders</a></div>
-          <div class="panel"><h3>Products to fix (0)</h3><p>Review products that need updates.</p><a class="btn btn-soft-green btn-block" href="#products">Update products</a></div>
+          <div class="panel"><h3 id="outTitle">Out of stock (0)</h3><p>Restock or hide products that have run out.</p><a class="btn btn-soft-green btn-block" href="#products">Update products</a></div>
+        </div>
+        <div class="head-row"><h3 class="blk-title">Business metrics</h3>
+          <div class="tabs"><button class="tab range active" type="button" data-days="7">7 days</button><button class="tab range" type="button" data-days="30">30 days</button><button class="tab range" type="button" data-days="90">90 days</button></div>
         </div>
         <div class="grid-3">
           <div class="panel metric"><span>Revenue</span><strong id="revenue">₦0</strong></div>
           <div class="panel metric"><span>Items sold</span><strong id="sold">0</strong></div>
           <div class="panel metric"><span>Products live</span><strong id="liveCount">0</strong></div>
+        </div>
+        <div class="panel">
+          <div class="score-head"><h3>Seller score</h3><div><b id="scoreNum">—</b><span id="scoreCount"> No ratings yet</span></div></div>
+          <div class="score-row"><span>Order cancellation rate</span><span id="v-cancel">—</span><div class="bar"><i id="f-cancel"></i></div><span class="badge" id="t-cancel">No data yet</span></div>
+          <div class="score-row"><span>Order return rate</span><span id="v-return">—</span><div class="bar"><i id="f-return"></i></div><span class="badge" id="t-return">No data yet</span></div>
+          <div class="score-row"><span>Average customer rating</span><span id="v-rating">—</span><div class="bar"><i id="f-rating"></i></div><span class="badge" id="t-rating">No data yet</span></div>
         </div>
       </section>
 
@@ -90,7 +100,7 @@
           <p class="hint">Use clear photos on a white background. Maximum 2MB per image.</p>
           <div class="form-row">
             <div class="field"><label for="p-name">Product name</label><input id="p-name" type="text"></div>
-            <div class="field"><label for="p-cat">Category</label><select id="p-cat"><option>Choose a category</option><option>Fashion</option><option>Health &amp; Beauty</option><option>Jewellery</option></select></div>
+            <div class="field"><label for="p-cat">Category</label><select id="p-cat"><option>Choose a category</option><option>Fashion</option><option>Health &amp; Beauty</option><option>Jewellery</option><option>Bags</option><option>Shoes</option></select></div>
             <div class="field"><label for="p-brand">Brand</label><input id="p-brand" type="text"></div>
             <div class="field"><label for="p-color">Color</label><input id="p-color" type="text"></div>
             <div class="field"><label for="p-price">Price (₦)</label><input id="p-price" type="number" min="0"></div>

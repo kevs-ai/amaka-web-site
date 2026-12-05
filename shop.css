@@ -47,3 +47,12 @@
 .field label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 5px; }
 .field input, .field textarea { width: 100%; padding: 9px 12px; border: 1px solid var(--border); border-radius: 4px; font: inherit; font-size: 13px; outline: none; }
 .field input:focus, .field textarea:focus { border-color: var(--green-dark); }
+
+/* product page extras */
+.detail-rating { font-size: 13px; color: var(--green-dark); margin-bottom: 10px; }
+.similar { grid-template-columns: repeat(3, 1fr); }
+.review { padding: 10px 0; border-top: 1px solid var(--border); font-size: 13px; }
+.review small { color: var(--text-muted); margin-left: 6px; }
+.review p { margin-top: 4px; color: var(--text-dark); }
+.muted { color: var(--text-muted); font-size: 13px; }
+@media (max-width: 900px) { .similar { grid-template-columns: repeat(2, 1fr); } }

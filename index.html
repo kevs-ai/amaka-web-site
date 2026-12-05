@@ -9,26 +9,26 @@
 </head>
 <body>
 
-  <div class="top-promo-bar">Free delivery on orders above ₦20,000 &nbsp;|&nbsp; Secure payments with Paystack</div>
+  <div class="top-promo-bar"><span>Free delivery on orders above ₦20,000</span><span>Easy returns</span><span>Secure payments</span></div>
   <header class="buyer-header">
     <div class="container header-inner">
       <a class="brand-placeholder" href="index.html"><span class="brand-mark">S</span> My Store</a>
       <form class="search-bar" onsubmit="return false">
-        <input type="search" placeholder="Search products, brands and categories">
-        <button class="btn btn-primary" type="submit">Search</button>
+        <input type="search" placeholder="Search products, brands and categories" aria-label="Search">
+        <button class="search-go" type="submit" aria-label="Search"><svg class="i"><use href="#i-search"/></svg></button>
       </form>
       <div class="header-actions">
-        <a class="header-link" href="seller.html">Sell with us</a>
-        <a class="header-link" href="cart.html">Cart <span class="cart-badge">0</span></a>
+        <a class="hdr-icon" href="#"><svg class="i"><use href="#i-user"/></svg><span>Account</span></a>
+        <a class="hdr-icon" href="#"><svg class="i"><use href="#i-heart"/></svg><span>Wishlist</span></a>
+        <a class="hdr-icon" href="cart.html"><svg class="i"><use href="#i-cart"/></svg><span>Cart</span><b class="cart-badge">0</b></a>
       </div>
     </div>
   </header>
   <nav class="nav-row" aria-label="Main">
     <div class="container">
-      <a class="all-cats" href="#shop" data-cat="">All categories</a>
-      <a href="index.html">Home</a>
-      <a href="#shop">Shop</a>
-      <a href="#shop">New arrivals</a>
+      <a class="all-cats" href="index.html#shop" data-cat=""><svg class="i"><use href="#i-menu"/></svg> All categories</a>
+      <a href="index.html">Home</a><a href="index.html#shop">Shop</a><a href="index.html#shop">New arrivals</a>
+      <a class="push" href="index.html">Track order</a>
     </div>
   </nav>
 
@@ -36,49 +36,57 @@
 
     <section class="hero">
       <div class="hero-copy">
-        <h1>Style you will love, delivered to your door</h1>
-        <p>Fresh fashion, beauty and jewellery picked by us. Order in minutes and pay securely.</p>
+        <h1>Elevate Your Everyday</h1>
+        <p>Discover quality products made for the way you live, delivered to your door.</p>
         <a class="btn btn-primary" href="#shop">Shop now</a>
+        <div class="hero-perks"><span><svg class="i"><use href="#i-shield"/></svg> Premium quality</span><span><svg class="i"><use href="#i-return"/></svg> Easy returns</span><span><svg class="i"><use href="#i-truck"/></svg> Fast delivery</span></div>
       </div>
-      <div class="hero-art"><div class="hero-badge"><b>New</b><span>in store</span></div></div>
+      <div class="hero-art"></div>
     </section>
 
     <section class="cat-row" aria-label="Categories">
-      <a class="cat-tile" href="#shop" data-cat="Fashion"><span class="cat-icon">👗</span>Fashion</a>
-      <a class="cat-tile" href="#shop" data-cat="Health & Beauty"><span class="cat-icon">💄</span>Health &amp; Beauty</a>
-      <a class="cat-tile" href="#shop" data-cat="Jewellery"><span class="cat-icon">💍</span>Jewellery</a>
-      <a class="cat-tile" href="#shop" data-cat="Lingerie"><span class="cat-icon">🩱</span>Lingerie</a>
-      <a class="cat-tile" href="#shop" data-cat="Shoes"><span class="cat-icon">👠</span>Shoes</a>
-      <a class="cat-tile" href="#shop" data-cat=""><span class="cat-icon">✨</span>View all</a>
+      <a class="cat-tile" href="#shop" data-cat="Fashion"><span class="cat-icon"><svg class="i"><use href="#i-shirt"/></svg></span>Fashion</a>
+      <a class="cat-tile" href="#shop" data-cat="Health & Beauty"><span class="cat-icon"><svg class="i"><use href="#i-sparkle"/></svg></span>Health &amp; Beauty</a>
+      <a class="cat-tile" href="#shop" data-cat="Jewellery"><span class="cat-icon"><svg class="i"><use href="#i-gem"/></svg></span>Jewellery</a>
+      <a class="cat-tile" href="#shop" data-cat="Bags"><span class="cat-icon"><svg class="i"><use href="#i-bag"/></svg></span>Bags</a>
+      <a class="cat-tile" href="#shop" data-cat="Shoes"><span class="cat-icon"><svg class="i"><use href="#i-shoe"/></svg></span>Shoes</a>
+      <a class="cat-tile" href="#shop" data-cat=""><span class="cat-icon"><svg class="i"><use href="#i-grid"/></svg></span>View all</a>
     </section>
 
     <section id="shop">
-      <div class="section-head"><h2 id="shopTitle">Top picks for you</h2><span class="product-count"></span></div>
+      <div class="section-head"><h2 id="shopTitle">Top picks for you</h2><a href="#shop" data-cat="">See all <svg class="i"><use href="#i-arrow"/></svg></a></div>
       <div class="product-grid" id="productGrid"></div>
     </section>
 
-    <section class="trust" aria-label="Why shop with us">
-      <div><b>Free delivery</b>On orders above ₦20,000</div>
-      <div><b>Easy returns</b>Return eligible items in 7 days</div>
-      <div><b>Secure payments</b>Pay safely with Paystack</div>
-      <div><b>Real support</b>We answer your questions fast</div>
+    <section class="promo-row" aria-label="Collections">
+      <a class="promo p1" href="#shop" data-cat="Fashion"><b>Fresh styles just in</b><span>Shop now <svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <a class="promo p2" href="#shop" data-cat="Health & Beauty"><b>Glow every day</b><span>Shop now <svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <a class="promo p3" href="#shop" data-cat="Jewellery"><b>Shine a little brighter</b><span>Shop now <svg class="i"><use href="#i-arrow"/></svg></span></a>
     </section>
 
     <section class="news-band">
-      <div><h2>Stay in the loop</h2><p>Get new arrivals and offers straight to your inbox.</p></div>
+      <div class="news-left"><span class="news-icon"><svg class="i"><use href="#i-mail"/></svg></span><div><h2>Stay in the loop</h2><p>Get new arrivals and offers straight to your inbox.</p></div></div>
       <form onsubmit="return false"><input type="email" placeholder="Enter your email" aria-label="Email"><button class="btn" type="submit">Subscribe</button></form>
+    </section>
+
+    <section class="trust" aria-label="Why shop with us">
+      <div><svg class="i"><use href="#i-truck"/></svg><p><b>Free delivery</b>On orders above ₦20,000</p></div>
+      <div><svg class="i"><use href="#i-return"/></svg><p><b>Easy returns</b>Within 7 days</p></div>
+      <div><svg class="i"><use href="#i-shield"/></svg><p><b>Secure payments</b>Pay safely with Paystack</p></div>
+      <div><svg class="i"><use href="#i-headset"/></svg><p><b>Friendly support</b>We reply fast</p></div>
     </section>
 
   </main>
 
   <footer class="buyer-footer">
-    <div class="container footer-top">
-      <div class="footer-brand"><span class="brand-mark">S</span> My Store</div>
-      <div class="footer-links">
-        <div><h4>Shop</h4><a href="#shop">All products</a><a href="cart.html">My cart</a></div>
-        <div><h4>Help</h4><a href="#">Returns</a></div>
-        <div><h4>Sellers</h4><a href="seller.html">Seller center</a></div>
+    <div class="container">
+      <div class="footer-cols">
+        <div><div class="footer-brand"><span class="brand-mark">S</span> My Store</div><p>Quality products, secure payments and fast delivery.</p></div>
+        <div><h4>Shop</h4><a href="#shop" data-cat="Fashion">Fashion</a><a href="#shop" data-cat="Health & Beauty">Health &amp; Beauty</a><a href="#shop" data-cat="Jewellery">Jewellery</a></div>
+        <div><h4>Customer service</h4><a href="cart.html">My cart</a><a href="#">Track order</a><a href="#">Returns</a></div>
+        <div><h4>Company</h4><a href="#">About us</a><a href="seller.html">Seller login</a></div>
       </div>
+      <div class="copyright">© My Store. All rights reserved.</div>
     </div>
   </footer>
 

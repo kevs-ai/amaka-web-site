@@ -6,26 +6,35 @@
   <title>Product</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="shop.css">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
 
-  <div class="top-promo-bar">Free delivery on orders above ₦20,000</div>
+  <div class="top-promo-bar"><span>Free delivery on orders above ₦20,000</span><span>Easy returns</span><span>Secure payments</span></div>
   <header class="buyer-header">
     <div class="container header-inner">
       <a class="brand-placeholder" href="index.html"><span class="brand-mark">S</span> My Store</a>
       <form class="search-bar" onsubmit="return false">
-        <input type="search" placeholder="Search products, brands and categories">
-        <button class="btn btn-primary" type="submit">Search</button>
+        <input type="search" placeholder="Search products, brands and categories" aria-label="Search">
+        <button class="search-go" type="submit" aria-label="Search"><svg class="i"><use href="#i-search"/></svg></button>
       </form>
       <div class="header-actions">
-        <a class="header-link" href="seller.html">Sell with us</a>
-        <a class="header-link" href="cart.html">Cart <span class="cart-badge">0</span></a>
+        <a class="hdr-icon" href="#"><svg class="i"><use href="#i-user"/></svg><span>Account</span></a>
+        <a class="hdr-icon" href="#"><svg class="i"><use href="#i-heart"/></svg><span>Wishlist</span></a>
+        <a class="hdr-icon" href="cart.html"><svg class="i"><use href="#i-cart"/></svg><span>Cart</span><b class="cart-badge">0</b></a>
       </div>
     </div>
   </header>
+  <nav class="nav-row" aria-label="Main">
+    <div class="container">
+      <a class="all-cats" href="index.html#shop" data-cat=""><svg class="i"><use href="#i-menu"/></svg> All categories</a>
+      <a href="index.html">Home</a><a href="index.html#shop">Shop</a><a href="index.html#shop">New arrivals</a>
+      <a class="push" href="index.html">Track order</a>
+    </div>
+  </nav>
 
   <main class="container buyer-main">
-    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Fashion</a> / <span id="pCrumb"></span></nav>
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span id="pCrumb"></span></nav>
 
     <div class="product-layout">
       <div>
@@ -38,6 +47,7 @@
             <div>
               <h1 class="detail-title">Loading...</h1>
               <p class="detail-meta"></p>
+              <p class="detail-rating" id="pRating"></p>
               <div class="detail-price"></div>
               <p class="detail-stock"></p>
               <div class="buy-row">
@@ -48,32 +58,32 @@
           </div>
         </div>
 
-        <div class="card">
-          <h2>Product details</h2>
-          <p id="pDesc"></p><p id="pHigh" style="margin-top:8px"></p>
-        </div>
-
+        <div class="card" id="hiCard" hidden><h2>Highlights</h2><ul class="spec-list" id="pHigh"></ul></div>
+        <div class="card"><h2>Product details</h2><p id="pDesc"></p></div>
         <div class="card">
           <h2>Specifications</h2>
           <dl class="spec-grid">
             <dt>SKU</dt><dd id="pSku"></dd>
+            <dt>Category</dt><dd id="pCat"></dd>
+            <dt>Brand</dt><dd id="pBrand"></dd>
             <dt>Colour</dt><dd id="pColor"></dd>
           </dl>
         </div>
+        <div class="card"><h2>Customer feedback</h2><div id="pReviews"></div></div>
+        <div class="card" id="simCard" hidden><h2>Similar products</h2><div class="product-grid similar" id="similar"></div></div>
       </div>
 
       <aside>
         <div class="card side-card">
           <h3>Delivery and returns</h3>
-          <p>Pickup station: from ₦750</p>
-          <p>Door delivery: from ₦1,500</p>
+          <p id="pShip"></p>
+          <p>Delivery fee is confirmed after payment.</p>
           <p>Free return within 7 days for eligible items.</p>
         </div>
         <div class="card side-card">
           <h3>Seller information</h3>
-          <p>My Store</p>
-          <p>0 followers</p>
-          <button class="btn btn-soft-green btn-block" type="button">Follow</button>
+          <p><b>My Store</b></p>
+          <p id="sScore">No seller ratings yet</p>
         </div>
       </aside>
     </div>
