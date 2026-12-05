@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seller Center</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="seller.css">
+</head>
+<body class="seller-body">
+
+  <header class="seller-topbar">
+    <div class="seller-topbar-left">
+      <button class="icon-toggle" type="button" aria-label="Toggle menu">☰</button>
+      <div class="vc-logo"><span class="brand-mark">S</span> Seller Center</div>
+    </div>
+    <a class="btn btn-outline-dark" href="index.html">View my store</a>
+  </header>
+
+  <div class="seller-layout">
+    <nav class="seller-sidebar" aria-label="Seller menu">
+      <a class="side-link" href="#home">Home</a>
+      <a class="side-link" href="#orders">Orders</a>
+      <a class="side-link" href="#products">Manage products</a>
+      <a class="side-link side-sub" href="#add-product">Add product</a>
+      <a class="side-link" href="#statements">Account statements</a>
+      <div class="side-user">My store <button class="text-btn" type="button" id="logoutBtn">Log out</button></div>
+    </nav>
+
+    <main class="seller-main">
+
+      <section id="home">
+        <h1 class="page-title">Hey there, here is where your store is at</h1>
+        <p class="page-sub">Your to-do list and sales for this week.</p>
+        <div class="grid-2">
+          <div class="panel"><h3 id="pendingTitle">Pending orders (0)</h3><p>Process new orders before they are cancelled.</p><a class="btn btn-soft-green btn-block" href="#orders">Check orders</a></div>
+          <div class="panel"><h3>Products to fix (0)</h3><p>Review products that need updates.</p><a class="btn btn-soft-green btn-block" href="#products">Update products</a></div>
+        </div>
+        <div class="grid-3">
+          <div class="panel metric"><span>Revenue</span><strong id="revenue">₦0</strong></div>
+          <div class="panel metric"><span>Items sold</span><strong id="sold">0</strong></div>
+          <div class="panel metric"><span>Products live</span><strong id="liveCount">0</strong></div>
+        </div>
+      </section>
+
+      <section id="orders">
+        <h2 class="page-title">Orders</h2>
+        <p class="page-sub">Track every order from pending to delivered.</p>
+        <div class="tabs">
+          <span class="tab active" id="pendingTab">Pending (0)</span><span class="tab">Ready to ship</span><span class="tab">Shipped</span><span class="tab">Delivered</span><span class="tab">Cancelled</span><span class="tab">Returned</span>
+        </div>
+        <div class="panel table-wrap">
+          <table class="data">
+            <thead><tr><th>Order number</th><th>Order date</th><th>Product</th><th>Payment</th><th>Price</th><th>Qty</th><th>Actions</th></tr></thead>
+            <tbody id="ordersBody"><tr><td class="empty" colspan="7">No orders yet. New orders will show up here.</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="products">
+        <h2 class="page-title">Product management</h2>
+        <p class="page-sub">See and edit everything you sell.</p>
+        <div class="toolbar">
+          <input type="search" placeholder="Search by product name or SKU">
+          <a class="btn btn-primary" href="#add-product">Add product</a>
+        </div>
+        <div class="panel table-wrap">
+          <table class="data">
+            <thead><tr><th>Name</th><th>SKU</th><th>Price</th><th>Quantity</th><th>Visible</th><th>Actions</th></tr></thead>
+            <tbody id="stockBody"><tr><td class="empty" colspan="6">You have no products yet. Click Add product to upload your first one.</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="add-product">
+        <h2 class="page-title">Add product</h2>
+        <p class="page-sub">Fill in the details buyers will see on your store.</p>
+        <div class="panel">
+          <h3>Product information</h3>
+          <div class="upload-row">
+            <label class="upload-box">+ Main image<input type="file" accept="image/*" hidden></label>
+            <label class="upload-box">+ Image<input type="file" accept="image/*" hidden></label>
+            <label class="upload-box">+ Image<input type="file" accept="image/*" hidden></label>
+            <label class="upload-box">+ Image<input type="file" accept="image/*" hidden></label>
+            <label class="upload-box">+ Image<input type="file" accept="image/*" hidden></label>
+            <label class="upload-box">+ Image<input type="file" accept="image/*" hidden></label>
+            <label class="upload-box">+ Image<input type="file" accept="image/*" hidden></label>
+            <label class="upload-box">+ Image<input type="file" accept="image/*" hidden></label>
+          </div>
+          <p class="hint">Use clear photos on a white background. Maximum 2MB per image.</p>
+          <div class="form-row">
+            <div class="field"><label for="p-name">Product name</label><input id="p-name" type="text"></div>
+            <div class="field"><label for="p-cat">Category</label><select id="p-cat"><option>Choose a category</option><option>Fashion</option><option>Health &amp; Beauty</option><option>Jewellery</option></select></div>
+            <div class="field"><label for="p-brand">Brand</label><input id="p-brand" type="text"></div>
+            <div class="field"><label for="p-color">Color</label><input id="p-color" type="text"></div>
+            <div class="field"><label for="p-price">Price (₦)</label><input id="p-price" type="number" min="0"></div>
+            <div class="field"><label for="p-qty">Quantity</label><input id="p-qty" type="number" min="0"></div>
+          </div>
+          <div class="field"><label for="p-desc">Product description</label><textarea id="p-desc"></textarea></div>
+          <div class="field"><label for="p-high">Highlights</label><textarea id="p-high"></textarea></div>
+          <div class="form-actions">
+            <a class="btn btn-outline-dark" href="#products">Cancel</a>
+            <button class="btn btn-primary" type="button" id="submitProduct">Submit product</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="statements">
+        <h2 class="page-title">Account statements</h2>
+        <p class="page-sub">What you have earned and what is still to be paid.</p>
+        <div class="grid-3">
+          <div class="panel metric"><span>Due and unpaid</span><strong>₦0</strong></div>
+          <div class="panel metric"><span>Open statement</span><strong>₦0</strong></div>
+          <div class="panel metric"><span>Paid in the last 3 months</span><strong>₦0</strong></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+  <div id="loginBox" style="position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:100">
+    <div class="panel" style="width:min(380px,92vw)">
+      <h3>Seller sign in</h3><p>Sign in to manage your store.</p>
+      <div class="field"><label for="lEmail">Email</label><input id="lEmail" type="email"></div>
+      <div class="field"><label for="lPass">Password</label><input id="lPass" type="password"></div>
+      <p id="loginMsg" style="color:#b3261e"></p>
+      <button class="btn btn-primary btn-block" type="button" id="loginBtn">Sign in</button>
+    </div>
+  </div>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>

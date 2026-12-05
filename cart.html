@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+  <div class="top-promo-bar">Free delivery on orders above ₦20,000</div>
+  <header class="buyer-header">
+    <div class="container header-inner">
+      <a class="brand-placeholder" href="index.html"><span class="brand-mark">S</span> My Store</a>
+      <form class="search-bar" onsubmit="return false">
+        <input type="search" placeholder="Search products, brands and categories">
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+      <div class="header-actions">
+        <a class="header-link" href="seller.html">Sell with us</a>
+        <a class="header-link" href="cart.html">Cart <span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container buyer-main">
+    <div class="product-layout">
+      <div class="card">
+        <h2 id="cartTitle">Cart (0)</h2>
+        <div id="cartList"></div>
+      </div>
+
+      <aside class="card">
+        <h2>Cart summary</h2>
+        <div class="summary-row"><span>Subtotal</span><span>₦0</span></div>
+        <div class="summary-row"><span>Delivery</span><span>Agreed after payment</span></div>
+        <div class="summary-row total"><span>Total</span><span>₦0</span></div>
+        <div class="field" style="margin-top:12px"><label for="cEmail">Email</label><input id="cEmail" type="email"></div>
+        <div class="field"><label for="cPhone">Phone number</label><input id="cPhone" type="tel"></div>
+        <div class="field"><label for="cAddress">Delivery address</label><textarea id="cAddress" style="min-height:70px"></textarea></div>
+        <button class="btn btn-primary btn-block" type="button" id="payBtn">Pay ₦0</button>
+        <a class="btn btn-outline-dark btn-block" href="index.html" style="margin-top:8px">Continue shopping</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="buyer-footer">
+    <div class="container footer-top">
+      <div class="footer-brand"><span class="brand-mark">S</span> My Store</div>
+    </div>
+  </footer>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>

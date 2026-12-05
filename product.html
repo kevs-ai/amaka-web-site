@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+  <div class="top-promo-bar">Free delivery on orders above ₦20,000</div>
+  <header class="buyer-header">
+    <div class="container header-inner">
+      <a class="brand-placeholder" href="index.html"><span class="brand-mark">S</span> My Store</a>
+      <form class="search-bar" onsubmit="return false">
+        <input type="search" placeholder="Search products, brands and categories">
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+      <div class="header-actions">
+        <a class="header-link" href="seller.html">Sell with us</a>
+        <a class="header-link" href="cart.html">Cart <span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container buyer-main">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Fashion</a> / <span id="pCrumb"></span></nav>
+
+    <div class="product-layout">
+      <div>
+        <div class="card">
+          <div class="detail-top">
+            <div>
+              <div class="gallery-main">Loading...</div>
+              <div class="gallery-thumbs"></div>
+            </div>
+            <div>
+              <h1 class="detail-title">Loading...</h1>
+              <p class="detail-meta"></p>
+              <div class="detail-price"></div>
+              <p class="detail-stock"></p>
+              <div class="buy-row">
+                <div class="qty"><button type="button" aria-label="Less">−</button><span>1</span><button type="button" aria-label="More">+</button></div>
+                <button class="btn btn-primary" type="button">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Product details</h2>
+          <p id="pDesc"></p><p id="pHigh" style="margin-top:8px"></p>
+        </div>
+
+        <div class="card">
+          <h2>Specifications</h2>
+          <dl class="spec-grid">
+            <dt>SKU</dt><dd id="pSku"></dd>
+            <dt>Colour</dt><dd id="pColor"></dd>
+          </dl>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card side-card">
+          <h3>Delivery and returns</h3>
+          <p>Pickup station: from ₦750</p>
+          <p>Door delivery: from ₦1,500</p>
+          <p>Free return within 7 days for eligible items.</p>
+        </div>
+        <div class="card side-card">
+          <h3>Seller information</h3>
+          <p>My Store</p>
+          <p>0 followers</p>
+          <button class="btn btn-soft-green btn-block" type="button">Follow</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="buyer-footer">
+    <div class="container footer-top">
+      <div class="footer-brand"><span class="brand-mark">S</span> My Store</div>
+      <form class="newsletter-form" onsubmit="return false">
+        <label for="nl">Get news and offers by email</label>
+        <div class="newsletter-row"><input id="nl" type="email" placeholder="Enter your email"><button class="btn btn-primary" type="submit">Subscribe</button></div>
+      </form>
+    </div>
+  </footer>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>

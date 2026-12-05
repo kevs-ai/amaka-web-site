@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <div class="top-promo-bar">Free delivery on orders above ₦20,000 &nbsp;|&nbsp; Secure payments with Paystack</div>
+  <header class="buyer-header">
+    <div class="container header-inner">
+      <a class="brand-placeholder" href="index.html"><span class="brand-mark">S</span> My Store</a>
+      <form class="search-bar" onsubmit="return false">
+        <input type="search" placeholder="Search products, brands and categories">
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+      <div class="header-actions">
+        <a class="header-link" href="seller.html">Sell with us</a>
+        <a class="header-link" href="cart.html">Cart <span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </header>
+  <nav class="nav-row" aria-label="Main">
+    <div class="container">
+      <a class="all-cats" href="#shop" data-cat="">All categories</a>
+      <a href="index.html">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#shop">New arrivals</a>
+    </div>
+  </nav>
+
+  <main class="container buyer-main">
+
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Style you will love, delivered to your door</h1>
+        <p>Fresh fashion, beauty and jewellery picked by us. Order in minutes and pay securely.</p>
+        <a class="btn btn-primary" href="#shop">Shop now</a>
+      </div>
+      <div class="hero-art"><div class="hero-badge"><b>New</b><span>in store</span></div></div>
+    </section>
+
+    <section class="cat-row" aria-label="Categories">
+      <a class="cat-tile" href="#shop" data-cat="Fashion"><span class="cat-icon">👗</span>Fashion</a>
+      <a class="cat-tile" href="#shop" data-cat="Health & Beauty"><span class="cat-icon">💄</span>Health &amp; Beauty</a>
+      <a class="cat-tile" href="#shop" data-cat="Jewellery"><span class="cat-icon">💍</span>Jewellery</a>
+      <a class="cat-tile" href="#shop" data-cat="Lingerie"><span class="cat-icon">🩱</span>Lingerie</a>
+      <a class="cat-tile" href="#shop" data-cat="Shoes"><span class="cat-icon">👠</span>Shoes</a>
+      <a class="cat-tile" href="#shop" data-cat=""><span class="cat-icon">✨</span>View all</a>
+    </section>
+
+    <section id="shop">
+      <div class="section-head"><h2 id="shopTitle">Top picks for you</h2><span class="product-count"></span></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="trust" aria-label="Why shop with us">
+      <div><b>Free delivery</b>On orders above ₦20,000</div>
+      <div><b>Easy returns</b>Return eligible items in 7 days</div>
+      <div><b>Secure payments</b>Pay safely with Paystack</div>
+      <div><b>Real support</b>We answer your questions fast</div>
+    </section>
+
+    <section class="news-band">
+      <div><h2>Stay in the loop</h2><p>Get new arrivals and offers straight to your inbox.</p></div>
+      <form onsubmit="return false"><input type="email" placeholder="Enter your email" aria-label="Email"><button class="btn" type="submit">Subscribe</button></form>
+    </section>
+
+  </main>
+
+  <footer class="buyer-footer">
+    <div class="container footer-top">
+      <div class="footer-brand"><span class="brand-mark">S</span> My Store</div>
+      <div class="footer-links">
+        <div><h4>Shop</h4><a href="#shop">All products</a><a href="cart.html">My cart</a></div>
+        <div><h4>Help</h4><a href="#">Returns</a></div>
+        <div><h4>Sellers</h4><a href="seller.html">Seller center</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>
